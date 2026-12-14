@@ -1,0 +1,57 @@
+import java.util.Properties
+
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+def ver = new Properties()
+rootProject.file('version.properties').withInputStream { ver.load(it) }
+
+// Release key lives outside the repo: /workspace/mr-happy-keys (see release-apk.sh).
+def keysDir = System.getenv('MRHAPPY_KEYS_DIR') ?: '/workspace/mr-happy-keys'
+def kp = new Properties()
+def kpf = new File(keysDir, 'keystore.properties')
+if (kpf.exists()) kpf.withInputStream { kp.load(it) }
+
+android {
+    namespace 'com.axzora.mrhappy'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.axzora.mrhappy'
+        minSdk 24
+        targetSdk 34
+        versionCode ver.getProperty('versionCode').toInteger()
+        versionName ver.getProperty('versionName')
+        buildConfigField 'String', 'DEFAULT_SERVER_URL', "\"" + (System.getenv('MRHAPPY_SERVER_URL') ?: 'https://walked-necessity-waves-tyler.trycloudflare.com/ultron') + "\""
+        buildConfigField 'String', 'MANIFEST_URL', '"https://raw.githubusercontent.com/axzoraharry/mr-happy-assistant-app/main/latest.json"'
+        buildConfigField 'String', 'MANIFEST_FALLBACK_URL', '"https://github.com/axzoraharry/mr-happy-assistant-app/releases/latest/download/latest.json"'
+    }
+    buildFeatures { buildConfig true }
+    signingConfigs {
+        release {
+            if (kp.getProperty('storeFile')) {
+                storeFile new File(keysDir, kp.getProperty('storeFile'))
+                storePassword kp.getProperty('storePassword')
+                keyAlias kp.getProperty('keyAlias')
+                keyPassword kp.getProperty('keyPassword')
+                enableV1Signing true
+                enableV2Signing true
+                enableV3Signing true
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (kp.getProperty('storeFile')) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    kotlinOptions { jvmTarget = '17' }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.13.1'
+}
