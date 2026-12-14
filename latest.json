@@ -2,7 +2,7 @@
   "latestVersionCode": 2,
   "versionName": "1.1",
   "apkUrl": "https://github.com/axzoraharry/mr-happy-assistant-app/releases/download/v1.1/MrHappyAssistant-1.1.apk",
-  "serverUrl": "https://309d-2a09-bac1-36c0-78-00-50a-6a.ngrok-free.app/ultron",
+  "serverUrl": "https://unarrested-semilunated-verdell.ngrok-free.dev/ultron",
   "notes": "Fixes ngrok's free 'Visit Site' warning page inside the app (custom User-Agent + ngrok-skip-browser-warning header). Server moved to ngrok.",
   "sha256": "885c2fbf97023fe374bfc45eb705497956d0d9be80074ad5010b8b0136c82257"
 }
