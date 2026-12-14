@@ -59,6 +59,7 @@ class MainActivity : Activity() {
         const val REQ_MIC = 1001
         const val REQ_INSTALL_PERM = 1002
         const val REQ_INSTALL = 1003
+        val NGROK_HEADERS = mapOf("ngrok-skip-browser-warning" to "1")
         const val BG = 0xFF070B11.toInt()
         const val ACCENT = 0xFF4FC3F7.toInt()
     }
@@ -151,7 +152,7 @@ class MainActivity : Activity() {
             cacheMode = WebSettings.LOAD_NO_CACHE
             useWideViewPort = true
             loadWithOverviewMode = true
-            userAgentString = userAgentString + " MrHappyAssistant/" + BuildConfig.VERSION_NAME
+            userAgentString = "MrHappyAssistant/" + BuildConfig.VERSION_NAME + " (Android)"
         }
         CookieManager.getInstance().setAcceptCookie(true)
         CookieManager.getInstance().setAcceptThirdPartyCookies(web, true)
@@ -310,7 +311,7 @@ class MainActivity : Activity() {
         pageFailed = false
         showStatus("Connecting…", spinner = true, buttons = false)
         web.clearCache(true)
-        web.loadUrl(url)
+        web.loadUrl(url, NGROK_HEADERS)
     }
 
     // ---------------------------------------------------------------- manifest / OTA

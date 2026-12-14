@@ -10,7 +10,11 @@ REPO_DIR=/workspace/mr-happy-assistant-app
 unset GITHUB_TOKEN GH_TOKEN
 exec 9>/workspace/mr-happy-logs/.release-apk.lock; flock -w 300 9
 cd "$REPO_DIR"
+# Tolerate local edits (e.g. an app change in progress): stash them around the rebase.
+STASHED=0
+if ! git diff --quiet || ! git diff --cached --quiet; then git stash push -q && STASHED=1; fi
 git pull -q --rebase origin main || true
+[ "$STASHED" = 1 ] && { git stash pop -q || echo "WARN: could not restore stashed local edits"; }
 CUR=$(jq -r .serverUrl latest.json)
 if [ "$CUR" = "$U" ]; then echo "app manifest already points at $U"; exit 0; fi
 jq --arg u "$U" '.serverUrl=$u' latest.json > latest.json.tmp && mv latest.json.tmp latest.json
