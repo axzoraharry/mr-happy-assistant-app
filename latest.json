@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 9,
   "versionName": "2.1.2-offline",
-  "apkUrl": "https://unarrested-semilunated-verdell.ngrok-free.dev/apk/MrHappy-offline-v2.1.2.apk",
+  "apkUrl": "https://github.com/axzoraharry/mr-happy-assistant-app/releases/download/v2.1.2/MrHappy-offline-v2.1.2.apk",
   "serverUrl": "https://unarrested-semilunated-verdell.ngrok-free.dev/ultron",
   "notes": "Offline 2.1.2: Mr Happy offline + AnyModelBot tab with embedded Node.js, plus fixes for running AnyModelBot on the phone.",
   "sha256": "5dccbc11fefceb238475984da85681d54bb53fed179bfb4195d9b2581e6c6ac2"
