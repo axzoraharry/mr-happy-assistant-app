@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 13,
-  "versionName": "2.1.6-offline",
-  "apkUrl": "https://github.com/axzoraharry/mr-happy-assistant-app/releases/download/v2.1.6/MrHappy-offline-v2.1.6.apk",
+  "latestVersionCode": 14,
+  "versionName": "2.1.7-offline",
+  "apkUrl": "https://github.com/axzoraharry/mr-happy-assistant-app/releases/download/v2.1.7/MrHappy-offline-v2.1.7.apk",
   "serverUrl": "https://unarrested-semilunated-verdell.ngrok-free.dev/ultron",
-  "notes": "Offline 2.1.6: new SATYUG tab with the SATYUG WORLD command centre (preview, sample data only) and a local command box.",
-  "sha256": "67f992b6dcaf0d03c0aa4716e9bd5a60a0459cfa5c1e0f6b2635798fc0d80b1b"
+  "notes": "Offline 2.1.7: SATYUG tab adds SATYUG GOA 360 with an offline Goa map, citizen mission tasks and a sample submission review queue (sample data only).",
+  "sha256": "16830bf73d1b276256b7d70c48139f45b45d69c02ed96a7e8ee8f5d6748b16d4"
 }
