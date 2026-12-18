@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 15,
-  "versionName": "2.1.8-offline",
-  "apkUrl": "https://github.com/axzoraharry/mr-happy-assistant-app/releases/download/v2.1.8/MrHappy-offline-v2.1.8.apk",
+  "latestVersionCode": 16,
+  "versionName": "2.1.9-offline",
+  "apkUrl": "https://github.com/axzoraharry/mr-happy-assistant-app/releases/download/v2.1.9/MrHappy-offline-v2.1.9.apk",
   "serverUrl": "https://unarrested-semilunated-verdell.ngrok-free.dev/ultron",
-  "notes": "Offline 2.1.8: Start all button under the tab strip starts the phone services (offline Mr Happy and embedded AnyModelBot if installed) and shows each status.",
-  "sha256": "a38405231dd22d85274d2613d8d56901c5a796dab7c03992191a726b83751c94"
+  "notes": "Offline 2.1.9: AXZORA INFINITY voice-first HOME with animated orb, greeting with device time, battery and network, voice and text commands through the offline brain, quick actions, activity feed, and bottom navigation HOME / ASSISTANT / DEVICES / AUTOMATION / PROFILE. Existing tabs, Start all, SIM calling, SATYUG and AnyModelBot are kept.",
+  "sha256": "3ff6b95cf71c0f4d1acc9d62b2736346986666c79d4fa5b53c256817c0b8ae74"
 }
