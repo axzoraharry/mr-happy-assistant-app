@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 14,
-  "versionName": "2.1.7-offline",
-  "apkUrl": "https://github.com/axzoraharry/mr-happy-assistant-app/releases/download/v2.1.7/MrHappy-offline-v2.1.7.apk",
+  "latestVersionCode": 15,
+  "versionName": "2.1.8-offline",
+  "apkUrl": "https://github.com/axzoraharry/mr-happy-assistant-app/releases/download/v2.1.8/MrHappy-offline-v2.1.8.apk",
   "serverUrl": "https://unarrested-semilunated-verdell.ngrok-free.dev/ultron",
-  "notes": "Offline 2.1.7: SATYUG tab adds SATYUG GOA 360 with an offline Goa map, citizen mission tasks and a sample submission review queue (sample data only).",
-  "sha256": "16830bf73d1b276256b7d70c48139f45b45d69c02ed96a7e8ee8f5d6748b16d4"
+  "notes": "Offline 2.1.8: Start all button under the tab strip starts the phone services (offline Mr Happy and embedded AnyModelBot if installed) and shows each status.",
+  "sha256": "a38405231dd22d85274d2613d8d56901c5a796dab7c03992191a726b83751c94"
 }
