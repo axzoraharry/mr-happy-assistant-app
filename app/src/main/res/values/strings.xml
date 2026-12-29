@@ -1,4 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Mr Happy Assistant</string>
+    <string name="status_starting">Starting Mr Happy Assistant…</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_settings">Server settings</string>
+    <string name="btn_check_updates">Check updates</string>
+    <string name="offline_cant_reach">Can\'t reach Mr Happy Assistant\n(%1$s)</string>
+    <string name="offline_http_error">Mr Happy Assistant server error (%1$d)</string>
+    <string name="offline_hint">%1$s\n\nThe assistant runs on Harry\'s server through a tunnel. Check your internet, then tap Retry. If the address changed, the app picks up the new one automatically; you can also set it in Server settings.</string>
+    <string name="mic_denied">Microphone denied: voice won\'t work. Allow it in App info &gt; Permissions.</string>
+    <string name="server_updated">Server address updated</string>
+    <string name="server_reloading">Server address changed, reloading</string>
+    <string name="server_invalid_https">Server URL must use https://</string>
+    <string name="update_title">Update available</string>
+    <string name="update_message">Version %1$s is available (you have %2$s).</string>
+    <string name="update_message_notes">Version %1$s is available (you have %2$s).\n\n%3$s</string>
+    <string name="update_positive">Update</string>
+    <string name="update_negative">Later</string>
+    <string name="update_downloading_title">Downloading update…</string>
+    <string name="update_downloading_msg">Please wait</string>
+    <string name="update_in_progress">Update download is already in progress</string>
+    <string name="update_failed_title">Update failed</string>
+    <string name="update_close">Close</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_up_to_date">You\'re up to date (%1$s)</string>
+    <string name="update_check_failed">Couldn\'t check for updates (offline or manifest unavailable)</string>
+    <string name="update_manifest_invalid">Update blocked: manifest failed security verification</string>
+    <string name="install_perm_title">Allow updates</string>
+    <string name="install_perm_msg">To install updates, allow \"Install unknown apps\" for Mr Happy Assistant, then come back.</string>
+    <string name="install_perm_open">Open settings</string>
+    <string name="install_perm_cancel">Cancel</string>
+    <string name="install_settings_failed">Couldn\'t open Android install settings</string>
+    <string name="install_open_failed">Couldn\'t open the installer: %1$s</string>
+    <string name="settings_title">Mr Happy Assistant settings</string>
+    <string name="settings_info">App version %1$s (%2$d)\nCurrent server: %3$s\nManifest server: %4$s%5$s</string>
+    <string name="settings_not_fetched">(not fetched yet)</string>
+    <string name="settings_manual_on">\nManual override is ON</string>
+    <string name="settings_url_hint">https://…/ultron</string>
+    <string name="settings_save">Save &amp; open</string>
+    <string name="settings_auto">Use automatic</string>
 </resources>
